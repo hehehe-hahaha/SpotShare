@@ -1,0 +1,3 @@
+# Environment variables (never upload)
+.env
+.env.*
