@@ -1,5 +1,11 @@
-# Environment variables
+# Environment variables & secrets
 .env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+secrets.json
 
 # Python
 __pycache__/
@@ -20,6 +26,7 @@ ENV/
 *.swp
 *.swo
 *~
+.cursor/
 
 # Testing
 .pytest_cache/
@@ -35,3 +42,34 @@ Thumbs.db
 build/
 dist/
 *.egg-info/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+*.backup
+
+# Logs
+*.log
+logs/
+
+# Temporary/Debug scripts (contain user emails/data)
+cleanup_*.py
+cleanup_*.sql
+debug_*.py
+test_*.py
+check_*.py
+trigger_*.py
+fix_*.py
+list_*.py
+
+# User uploaded content
+uploads/
+media/
+
+# Backup files
+*.bak
+*.backup
+*~
